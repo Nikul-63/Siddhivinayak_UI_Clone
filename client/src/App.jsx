@@ -2,6 +2,7 @@ import React from 'react';
 import TopBar from './components/TopBar';
 import NavBar from './components/NavBar';
 import Hero from './components/Hero';
+import FeatureStrip from './components/FeatureStrip';
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
       </header>
       <main className="w-full flex-grow">
         <Hero/>
+        <FeatureStrip/>
       </main>
     </div>
   )
