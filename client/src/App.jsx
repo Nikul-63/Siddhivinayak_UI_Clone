@@ -1,10 +1,11 @@
 import React from 'react';
+import TopBar from './components/TopBar';
 
 const App = () => {
   return (
-    <>
-      <h1>Govind Dabhi</h1>
-    </>
+    <div>
+      <TopBar/>
+    </div>
   )
 }
 
