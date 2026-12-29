@@ -10,6 +10,7 @@ import ServicesSection from './components/ServicesSection';
 import AdhesiveSection from './components/AdhesiveSection';
 import MaintenanceProducts from './components/MaintenanceProducts';
 import ExpertSection from './components/ExpertSection';
+import Footer from './components/Footer';
 
 const App = () => {
   return (
@@ -29,6 +30,7 @@ const App = () => {
         <MaintenanceProducts/>
         <ExpertSection/>
       </main>
+      <Footer/>
     </div>
   )
 }
