@@ -33,7 +33,7 @@ const AdhesiveSection = () => {
 
                     {/* Right: Heading + Paragraphs */}
                     <div className="lg:col-span-7">
-                        <h2 className="text-2xl font-extrabold uppercase leading-tight tracking-tight text-black sm:text-3xl lg:text-4xl">
+                        <h2 className="text-2xl font-extrabold uppercase leading-7 text-black sm:text-3xl lg:text-4xl">
                             ADHESIVES FOR YOUR <br className="hidden sm:block" /> INDUSTRIAL APPLICATION
                         </h2>
 

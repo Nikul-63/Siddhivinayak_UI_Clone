@@ -8,6 +8,7 @@ import AboutSection from './components/AboutSection';
 import StatsBanner from './components/StatsBanner';
 import ServicesSection from './components/ServicesSection';
 import AdhesiveSection from './components/AdhesiveSection';
+import MaintenanceProducts from './components/MaintenanceProducts';
 
 const App = () => {
   return (
@@ -24,6 +25,7 @@ const App = () => {
         <StatsBanner/>
         <ServicesSection/>
         <AdhesiveSection/>
+        <MaintenanceProducts/>
       </main>
     </div>
   )
