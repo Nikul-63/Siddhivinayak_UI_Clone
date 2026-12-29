@@ -7,6 +7,7 @@ import DivisonGallery from './components/DivisionGallery';
 import AboutSection from './components/AboutSection';
 import StatsBanner from './components/StatsBanner';
 import ServicesSection from './components/ServicesSection';
+import AdhesiveSection from './components/AdhesiveSection';
 
 const App = () => {
   return (
@@ -22,6 +23,7 @@ const App = () => {
         <AboutSection/>
         <StatsBanner/>
         <ServicesSection/>
+        <AdhesiveSection/>
       </main>
     </div>
   )
