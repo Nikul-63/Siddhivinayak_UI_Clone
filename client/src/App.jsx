@@ -4,6 +4,7 @@ import NavBar from './components/NavBar';
 import Hero from './components/Hero';
 import FeatureStrip from './components/FeatureStrip';
 import DivisonGallery from './components/DivisionGallery';
+import AboutSection from './components/AboutSection';
 
 const App = () => {
   return (
@@ -15,8 +16,9 @@ const App = () => {
       <main className="w-full flex-grow">
         <Hero/>
         <FeatureStrip/>
+        <DivisonGallery/>
+        <AboutSection/>
       </main>
-      <DivisonGallery/>
     </div>
   )
 }
