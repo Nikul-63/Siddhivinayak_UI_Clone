@@ -6,6 +6,7 @@ import FeatureStrip from './components/FeatureStrip';
 import DivisonGallery from './components/DivisionGallery';
 import AboutSection from './components/AboutSection';
 import StatsBanner from './components/StatsBanner';
+import ServicesSection from './components/ServicesSection';
 
 const App = () => {
   return (
@@ -20,6 +21,7 @@ const App = () => {
         <DivisonGallery/>
         <AboutSection/>
         <StatsBanner/>
+        <ServicesSection/>
       </main>
     </div>
   )
